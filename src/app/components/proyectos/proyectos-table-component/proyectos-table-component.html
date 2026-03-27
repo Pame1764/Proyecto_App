@@ -17,6 +17,26 @@
             </tr>
         </thead>
         <tbody>
+          
+        <tr *ngFor="let p of proyectos">
+        <td>{{ p.id }}</td>
+        <td>{{ p.titulo }}</td>
+        <td>{{ p.responsable }}</td>
+        <td>{{ p.estado }}</td>
+        <td>
+      <button 
+        class="btn btn-sm btn-warning"
+          (click)="editar(p)">
+                Editar
+      </button>
+      <button 
+  class="btn btn-sm btn-danger"
+  (click)="eliminar(p.id)">
+  Eliminar
+</button>
+       </td>
+       </tr>
+
              
         </tbody>
     </table>

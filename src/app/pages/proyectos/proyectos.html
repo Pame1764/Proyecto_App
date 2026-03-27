@@ -1,12 +1,19 @@
 
 <div class="row p-2">
 
-    <div class="col-4">
-        <app-proyectos-form-component></app-proyectos-form-component>
-    </div>
+  <div class="col-4">
+    <app-proyectos-form
+      [proyecto]="proyectoSeleccionado"
+      (guardarProyecto)="agregarProyecto($event)">
+    </app-proyectos-form>
+  </div>
 
-    <div class="col-8">
-        <app-proyectos-table-component></app-proyectos-table-component>
-    </div>
+  <div class="col-8">
+    <app-proyectos-table-component
+      [proyectos]="proyectos"
+      (eliminarProyecto)="eliminarProyecto($event)"
+      (editarProyecto)="editarProyecto($event)">
+    </app-proyectos-table-component>
+  </div>
 
 </div>

@@ -2,13 +2,33 @@
   <div class="card-header">
     Nuevo Proyecto
   </div>
+
   <div class="card-body">
-    
-    <label class="label">Titulo:</label>
-    <input class="form-control form-control-sm" type="text" placeholder="Ingresar información aquí" aria-label=".form-control-sm example">
-    <label class="label">Responsable:</label>
-    
-    <input class="form-control form-control-sm" type="text" placeholder="Ingresar información aquí" aria-label=".form-control-sm example">
+
+    <label>Título:</label>
+    <input 
+      [(ngModel)]="proyecto.titulo"
+      class="form-control form-control-sm mb-2" 
+      type="text" 
+      placeholder="Ingresar título">
+
+    <label>Responsable:</label>
+    <input 
+      [(ngModel)]="proyecto.responsable"
+      class="form-control form-control-sm mb-2" 
+      type="text" 
+      placeholder="Ingresar responsable">
+
+    <label>Estado:</label>
+    <input 
+      [(ngModel)]="proyecto.estado"
+      class="form-control form-control-sm mb-2" 
+      type="text" 
+      placeholder="Ingresar estado">
+
+    <button (click)="guardar()" class="btn btn-success mt-2">
+      Guardar
+    </button>
 
   </div>
 </div>
